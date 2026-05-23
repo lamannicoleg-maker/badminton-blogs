@@ -1,0 +1,156 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\ravar\\OneDrive\\Documents\\ASP.NETCORE DOCS\\projects\\BadmintonBlogs\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{9CCC68F3-8E14-422F-B578-36094D2369DC}|BadmintonBlogs\\BadmintonBlogs.csproj|c:\\users\\ravar\\onedrive\\documents\\asp.netcore docs\\projects\\badmintonblogs\\badmintonblogs\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9CCC68F3-8E14-422F-B578-36094D2369DC}|BadmintonBlogs\\BadmintonBlogs.csproj|solutionrelative:badmintonblogs\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9CCC68F3-8E14-422F-B578-36094D2369DC}|BadmintonBlogs\\BadmintonBlogs.csproj|c:\\users\\ravar\\onedrive\\documents\\asp.netcore docs\\projects\\badmintonblogs\\badmintonblogs\\controllers\\blogcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9CCC68F3-8E14-422F-B578-36094D2369DC}|BadmintonBlogs\\BadmintonBlogs.csproj|solutionrelative:badmintonblogs\\controllers\\blogcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9CCC68F3-8E14-422F-B578-36094D2369DC}|BadmintonBlogs\\BadmintonBlogs.csproj|c:\\users\\ravar\\onedrive\\documents\\asp.netcore docs\\projects\\badmintonblogs\\badmintonblogs\\views\\shared\\error404.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9CCC68F3-8E14-422F-B578-36094D2369DC}|BadmintonBlogs\\BadmintonBlogs.csproj|solutionrelative:badmintonblogs\\views\\shared\\error404.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9CCC68F3-8E14-422F-B578-36094D2369DC}|BadmintonBlogs\\BadmintonBlogs.csproj|c:\\users\\ravar\\onedrive\\documents\\asp.netcore docs\\projects\\badmintonblogs\\badmintonblogs\\wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{9CCC68F3-8E14-422F-B578-36094D2369DC}|BadmintonBlogs\\BadmintonBlogs.csproj|solutionrelative:badmintonblogs\\wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9CCC68F3-8E14-422F-B578-36094D2369DC}|BadmintonBlogs\\BadmintonBlogs.csproj|c:\\users\\ravar\\onedrive\\documents\\asp.netcore docs\\projects\\badmintonblogs\\badmintonblogs\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9CCC68F3-8E14-422F-B578-36094D2369DC}|BadmintonBlogs\\BadmintonBlogs.csproj|solutionrelative:badmintonblogs\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9CCC68F3-8E14-422F-B578-36094D2369DC}|BadmintonBlogs\\BadmintonBlogs.csproj|c:\\users\\ravar\\onedrive\\documents\\asp.netcore docs\\projects\\badmintonblogs\\badmintonblogs\\views\\blog\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9CCC68F3-8E14-422F-B578-36094D2369DC}|BadmintonBlogs\\BadmintonBlogs.csproj|solutionrelative:badmintonblogs\\views\\blog\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9CCC68F3-8E14-422F-B578-36094D2369DC}|BadmintonBlogs\\BadmintonBlogs.csproj|c:\\users\\ravar\\onedrive\\documents\\asp.netcore docs\\projects\\badmintonblogs\\badmintonblogs\\views\\blog\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9CCC68F3-8E14-422F-B578-36094D2369DC}|BadmintonBlogs\\BadmintonBlogs.csproj|solutionrelative:badmintonblogs\\views\\blog\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9CCC68F3-8E14-422F-B578-36094D2369DC}|BadmintonBlogs\\BadmintonBlogs.csproj|c:\\users\\ravar\\onedrive\\documents\\asp.netcore docs\\projects\\badmintonblogs\\badmintonblogs\\models\\post.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9CCC68F3-8E14-422F-B578-36094D2369DC}|BadmintonBlogs\\BadmintonBlogs.csproj|solutionrelative:badmintonblogs\\models\\post.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\ravar\\OneDrive\\Documents\\ASP.NETCORE DOCS\\projects\\BadmintonBlogs\\BadmintonBlogs\\Program.cs",
+              "RelativeDocumentMoniker": "BadmintonBlogs\\Program.cs",
+              "ToolTip": "C:\\Users\\ravar\\OneDrive\\Documents\\ASP.NETCORE DOCS\\projects\\BadmintonBlogs\\BadmintonBlogs\\Program.cs",
+              "RelativeToolTip": "BadmintonBlogs\\Program.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAABQAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-16T08:15:08.912Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "BlogController.cs",
+              "DocumentMoniker": "C:\\Users\\ravar\\OneDrive\\Documents\\ASP.NETCORE DOCS\\projects\\BadmintonBlogs\\BadmintonBlogs\\Controllers\\BlogController.cs",
+              "RelativeDocumentMoniker": "BadmintonBlogs\\Controllers\\BlogController.cs",
+              "ToolTip": "C:\\Users\\ravar\\OneDrive\\Documents\\ASP.NETCORE DOCS\\projects\\BadmintonBlogs\\BadmintonBlogs\\Controllers\\BlogController.cs",
+              "RelativeToolTip": "BadmintonBlogs\\Controllers\\BlogController.cs",
+              "ViewState": "AgIAAK4AAAAAAAAAAAAQwMEAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-16T08:01:06.382Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Error404.cshtml",
+              "DocumentMoniker": "C:\\Users\\ravar\\OneDrive\\Documents\\ASP.NETCORE DOCS\\projects\\BadmintonBlogs\\BadmintonBlogs\\Views\\Shared\\Error404.cshtml",
+              "RelativeDocumentMoniker": "BadmintonBlogs\\Views\\Shared\\Error404.cshtml",
+              "ToolTip": "C:\\Users\\ravar\\OneDrive\\Documents\\ASP.NETCORE DOCS\\projects\\BadmintonBlogs\\BadmintonBlogs\\Views\\Shared\\Error404.cshtml",
+              "RelativeToolTip": "BadmintonBlogs\\Views\\Shared\\Error404.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-16T09:02:00.738Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "site.css",
+              "DocumentMoniker": "C:\\Users\\ravar\\OneDrive\\Documents\\ASP.NETCORE DOCS\\projects\\BadmintonBlogs\\BadmintonBlogs\\wwwroot\\css\\site.css",
+              "RelativeDocumentMoniker": "BadmintonBlogs\\wwwroot\\css\\site.css",
+              "ToolTip": "C:\\Users\\ravar\\OneDrive\\Documents\\ASP.NETCORE DOCS\\projects\\BadmintonBlogs\\BadmintonBlogs\\wwwroot\\css\\site.css",
+              "RelativeToolTip": "BadmintonBlogs\\wwwroot\\css\\site.css",
+              "ViewState": "AgIAAI0AAAAAAAAAAAAAAGwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2026-05-16T08:37:44.908Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\ravar\\OneDrive\\Documents\\ASP.NETCORE DOCS\\projects\\BadmintonBlogs\\BadmintonBlogs\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "BadmintonBlogs\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\ravar\\OneDrive\\Documents\\ASP.NETCORE DOCS\\projects\\BadmintonBlogs\\BadmintonBlogs\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "BadmintonBlogs\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAABUAAAAAAAAAAAAiwCsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-16T08:34:04.959Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "C:\\Users\\ravar\\OneDrive\\Documents\\ASP.NETCORE DOCS\\projects\\BadmintonBlogs\\BadmintonBlogs\\Views\\Blog\\Details.cshtml",
+              "RelativeDocumentMoniker": "BadmintonBlogs\\Views\\Blog\\Details.cshtml",
+              "ToolTip": "C:\\Users\\ravar\\OneDrive\\Documents\\ASP.NETCORE DOCS\\projects\\BadmintonBlogs\\BadmintonBlogs\\Views\\Blog\\Details.cshtml",
+              "RelativeToolTip": "BadmintonBlogs\\Views\\Blog\\Details.cshtml",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAABwAAABSAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-16T08:01:52.93Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\ravar\\OneDrive\\Documents\\ASP.NETCORE DOCS\\projects\\BadmintonBlogs\\BadmintonBlogs\\Views\\Blog\\Index.cshtml",
+              "RelativeDocumentMoniker": "BadmintonBlogs\\Views\\Blog\\Index.cshtml",
+              "ToolTip": "C:\\Users\\ravar\\OneDrive\\Documents\\ASP.NETCORE DOCS\\projects\\BadmintonBlogs\\BadmintonBlogs\\Views\\Blog\\Index.cshtml",
+              "RelativeToolTip": "BadmintonBlogs\\Views\\Blog\\Index.cshtml",
+              "ViewState": "AgIAABsAAAAAAAAAAAAAAAsAAABAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-16T08:01:42.774Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Post.cs",
+              "DocumentMoniker": "C:\\Users\\ravar\\OneDrive\\Documents\\ASP.NETCORE DOCS\\projects\\BadmintonBlogs\\BadmintonBlogs\\Models\\Post.cs",
+              "RelativeDocumentMoniker": "BadmintonBlogs\\Models\\Post.cs",
+              "ToolTip": "C:\\Users\\ravar\\OneDrive\\Documents\\ASP.NETCORE DOCS\\projects\\BadmintonBlogs\\BadmintonBlogs\\Models\\Post.cs",
+              "RelativeToolTip": "BadmintonBlogs\\Models\\Post.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAowAgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-16T07:59:31.283Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,195 @@
+C:\Users\ravar\OneDrive\Documents\ASP.NETCORE DOCS\projects\BadmintonBlogs\BadmintonBlogs\bin\Debug\net10.0\appsettings.Development.json
+C:\Users\ravar\OneDrive\Documents\ASP.NETCORE DOCS\projects\BadmintonBlogs\BadmintonBlogs\bin\Debug\net10.0\appsettings.json
+C:\Users\ravar\OneDrive\Documents\ASP.NETCORE DOCS\projects\BadmintonBlogs\BadmintonBlogs\bin\Debug\net10.0\BadmintonBlogs.staticwebassets.runtime.json
+C:\Users\ravar\OneDrive\Documents\ASP.NETCORE DOCS\projects\BadmintonBlogs\BadmintonBlogs\bin\Debug\net10.0\BadmintonBlogs.staticwebassets.endpoints.json
+C:\Users\ravar\OneDrive\Documents\ASP.NETCORE DOCS\projects\BadmintonBlogs\BadmintonBlogs\bin\Debug\net10.0\BadmintonBlogs.exe
+C:\Users\ravar\OneDrive\Documents\ASP.NETCORE DOCS\projects\BadmintonBlogs\BadmintonBlogs\bin\Debug\net10.0\BadmintonBlogs.deps.json
+C:\Users\ravar\OneDrive\Documents\ASP.NETCORE DOCS\projects\BadmintonBlogs\BadmintonBlogs\bin\Debug\net10.0\BadmintonBlogs.runtimeconfig.json
+C:\Users\ravar\OneDrive\Documents\ASP.NETCORE DOCS\projects\BadmintonBlogs\BadmintonBlogs\bin\Debug\net10.0\BadmintonBlogs.dll
+C:\Users\ravar\OneDrive\Documents\ASP.NETCORE DOCS\projects\BadmintonBlogs\BadmintonBlogs\bin\Debug\net10.0\BadmintonBlogs.pdb
+C:\Users\ravar\OneDrive\Documents\ASP.NETCORE DOCS\projects\BadmintonBlogs\BadmintonBlogs\obj\Debug\net10.0\rpswa.dswa.cache.json
+C:\Users\ravar\OneDrive\Documents\ASP.NETCORE DOCS\projects\BadmintonBlogs\BadmintonBlogs\obj\Debug\net10.0\BadmintonBlogs.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ravar\OneDrive\Documents\ASP.NETCORE DOCS\projects\BadmintonBlogs\BadmintonBlogs\obj\Debug\net10.0\BadmintonBlogs.AssemblyInfoInputs.cache
+C:\Users\ravar\OneDrive\Documents\ASP.NETCORE DOCS\projects\BadmintonBlogs\BadmintonBlogs\obj\Debug\net10.0\BadmintonBlogs.AssemblyInfo.cs
+C:\Users\ravar\OneDrive\Documents\ASP.NETCORE DOCS\projects\BadmintonBlogs\BadmintonBlogs\obj\Debug\net10.0\BadmintonBlogs.csproj.CoreCompileInputs.cache
+C:\Users\ravar\OneDrive\Documents\ASP.NETCORE DOCS\projects\BadmintonBlogs\BadmintonBlogs\obj\Debug\net10.0\BadmintonBlogs.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\ravar\OneDrive\Documents\ASP.NETCORE DOCS\projects\BadmintonBlogs\BadmintonBlogs\obj\Debug\net10.0\BadmintonBlogs.RazorAssemblyInfo.cache
+C:\Users\ravar\OneDrive\Documents\ASP.NETCORE DOCS\projects\BadmintonBlogs\BadmintonBlogs\obj\Debug\net10.0\BadmintonBlogs.RazorAssemblyInfo.cs
+C:\Users\ravar\OneDrive\Documents\ASP.NETCORE DOCS\projects\BadmintonBlogs\BadmintonBlogs\obj\Debug\net10.0\rjimswa.dswa.cache.json
+C:\Users\ravar\OneDrive\Documents\ASP.NETCORE DOCS\projects\BadmintonBlogs\BadmintonBlogs\obj\Debug\net10.0\rjsmrazor.dswa.cache.json
+C:\Users\ravar\OneDrive\Documents\ASP.NETCORE DOCS\projects\BadmintonBlogs\BadmintonBlogs\obj\Debug\net10.0\rjsmcshtml.dswa.cache.json
+C:\Users\ravar\OneDrive\Documents\ASP.NETCORE DOCS\projects\BadmintonBlogs\BadmintonBlogs\obj\Debug\net10.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
+C:\Users\ravar\OneDrive\Documents\ASP.NETCORE DOCS\projects\BadmintonBlogs\BadmintonBlogs\obj\Debug\net10.0\scopedcss\bundle\BadmintonBlogs.styles.css
+C:\Users\ravar\OneDrive\Documents\ASP.NETCORE DOCS\projects\BadmintonBlogs\BadmintonBlogs\obj\Debug\net10.0\scopedcss\projectbundle\BadmintonBlogs.bundle.scp.css
+C:\Users\ravar\OneDrive\Documents\ASP.NETCORE DOCS\projects\BadmintonBlogs\BadmintonBlogs\obj\Debug\net10.0\compressed\4t99791zdx-{0}-61n19gt1b8-61n19gt1b8.gz
+C:\Users\ravar\OneDrive\Documents\ASP.NETCORE DOCS\projects\BadmintonBlogs\BadmintonBlogs\obj\Debug\net10.0\compressed\0ai1tscga0-{0}-xtxxf3hu2r-xtxxf3hu2r.gz
+C:\Users\ravar\OneDrive\Documents\ASP.NETCORE DOCS\projects\BadmintonBlogs\BadmintonBlogs\obj\Debug\net10.0\compressed\0tm4muclka-{0}-bqjiyaj88i-bqjiyaj88i.gz
+C:\Users\ravar\OneDrive\Documents\ASP.NETCORE DOCS\projects\BadmintonBlogs\BadmintonBlogs\obj\Debug\net10.0\compressed\j24t4i60j6-{0}-c2jlpeoesf-c2jlpeoesf.gz
+C:\Users\ravar\OneDrive\Documents\ASP.NETCORE DOCS\projects\BadmintonBlogs\BadmintonBlogs\obj\Debug\net10.0\compressed\7lp13lzr5p-{0}-erw9l3u2r3-erw9l3u2r3.gz
+C:\Users\ravar\OneDrive\Documents\ASP.NETCORE DOCS\projects\BadmintonBlogs\BadmintonBlogs\obj\Debug\net10.0\compressed\boj22xfikd-{0}-aexeepp0ev-aexeepp0ev.gz
+C:\Users\ravar\OneDrive\Documents\ASP.NETCORE DOCS\projects\BadmintonBlogs\BadmintonBlogs\obj\Debug\net10.0\compressed\u8y1skzjwm-{0}-d7shbmvgxk-d7shbmvgxk.gz
+C:\Users\ravar\OneDrive\Documents\ASP.NETCORE DOCS\projects\BadmintonBlogs\BadmintonBlogs\obj\Debug\net10.0\compressed\qjw3rtk7ht-{0}-ausgxo2sd3-ausgxo2sd3.gz
+C:\Users\ravar\OneDrive\Documents\ASP.NETCORE DOCS\projects\BadmintonBlogs\BadmintonBlogs\obj\Debug\net10.0\compressed\9z3a563gru-{0}-k8d9w2qqmf-k8d9w2qqmf.gz
+C:\Users\ravar\OneDrive\Documents\ASP.NETCORE DOCS\projects\BadmintonBlogs\BadmintonBlogs\obj\Debug\net10.0\compressed\1am1bqd59b-{0}-cosvhxvwiu-cosvhxvwiu.gz
+C:\Users\ravar\OneDrive\Documents\ASP.NETCORE DOCS\projects\BadmintonBlogs\BadmintonBlogs\obj\Debug\net10.0\compressed\ooqjc31i2z-{0}-ub07r2b239-ub07r2b239.gz
+C:\Users\ravar\OneDrive\Documents\ASP.NETCORE DOCS\projects\BadmintonBlogs\BadmintonBlogs\obj\Debug\net10.0\compressed\3q2rzuftfk-{0}-fvhpjtyr6v-fvhpjtyr6v.gz
+C:\Users\ravar\OneDrive\Documents\ASP.NETCORE DOCS\projects\BadmintonBlogs\BadmintonBlogs\obj\Debug\net10.0\compressed\l8l4szqc2e-{0}-b7pk76d08c-b7pk76d08c.gz
+C:\Users\ravar\OneDrive\Documents\ASP.NETCORE DOCS\projects\BadmintonBlogs\BadmintonBlogs\obj\Debug\net10.0\compressed\5nlpa7h4hn-{0}-fsbi9cje9m-fsbi9cje9m.gz
+C:\Users\ravar\OneDrive\Documents\ASP.NETCORE DOCS\projects\BadmintonBlogs\BadmintonBlogs\obj\Debug\net10.0\compressed\zeetcb4zgw-{0}-rzd6atqjts-rzd6atqjts.gz
+C:\Users\ravar\OneDrive\Documents\ASP.NETCORE DOCS\projects\BadmintonBlogs\BadmintonBlogs\obj\Debug\net10.0\compressed\xd6mkj6i3r-{0}-ee0r1s7dh0-ee0r1s7dh0.gz
+C:\Users\ravar\OneDrive\Documents\ASP.NETCORE DOCS\projects\BadmintonBlogs\BadmintonBlogs\obj\Debug\net10.0\compressed\gosqhondv9-{0}-dxx9fxp4il-dxx9fxp4il.gz
+C:\Users\ravar\OneDrive\Documents\ASP.NETCORE DOCS\projects\BadmintonBlogs\BadmintonBlogs\obj\Debug\net10.0\compressed\hdz7fza76u-{0}-jd9uben2k1-jd9uben2k1.gz
+C:\Users\ravar\OneDrive\Documents\ASP.NETCORE DOCS\projects\BadmintonBlogs\BadmintonBlogs\obj\Debug\net10.0\compressed\loxwz8b4wv-{0}-khv3u5hwcm-khv3u5hwcm.gz
+C:\Users\ravar\OneDrive\Documents\ASP.NETCORE DOCS\projects\BadmintonBlogs\BadmintonBlogs\obj\Debug\net10.0\compressed\wn4gbw2mw0-{0}-r4e9w2rdcm-r4e9w2rdcm.gz
+C:\Users\ravar\OneDrive\Documents\ASP.NETCORE DOCS\projects\BadmintonBlogs\BadmintonBlogs\obj\Debug\net10.0\compressed\n4awgsi9c0-{0}-lcd1t2u6c8-lcd1t2u6c8.gz
+C:\Users\ravar\OneDrive\Documents\ASP.NETCORE DOCS\projects\BadmintonBlogs\BadmintonBlogs\obj\Debug\net10.0\compressed\n8xq8tyj1w-{0}-c2oey78nd0-c2oey78nd0.gz
+C:\Users\ravar\OneDrive\Documents\ASP.NETCORE DOCS\projects\BadmintonBlogs\BadmintonBlogs\obj\Debug\net10.0\compressed\ow3063e30i-{0}-tdbxkamptv-tdbxkamptv.gz
+C:\Users\ravar\OneDrive\Documents\ASP.NETCORE DOCS\projects\BadmintonBlogs\BadmintonBlogs\obj\Debug\net10.0\compressed\m01egtrcd1-{0}-j5mq2jizvt-j5mq2jizvt.gz
+C:\Users\ravar\OneDrive\Documents\ASP.NETCORE DOCS\projects\BadmintonBlogs\BadmintonBlogs\obj\Debug\net10.0\compressed\n842nxlsxm-{0}-06098lyss8-06098lyss8.gz
+C:\Users\ravar\OneDrive\Documents\ASP.NETCORE DOCS\projects\BadmintonBlogs\BadmintonBlogs\obj\Debug\net10.0\compressed\q23qm17eny-{0}-nvvlpmu67g-nvvlpmu67g.gz
+C:\Users\ravar\OneDrive\Documents\ASP.NETCORE DOCS\projects\BadmintonBlogs\BadmintonBlogs\obj\Debug\net10.0\compressed\ug7szh9a08-{0}-s35ty4nyc5-s35ty4nyc5.gz
+C:\Users\ravar\OneDrive\Documents\ASP.NETCORE DOCS\projects\BadmintonBlogs\BadmintonBlogs\obj\Debug\net10.0\compressed\a2a7fndham-{0}-pj5nd1wqec-pj5nd1wqec.gz
+C:\Users\ravar\OneDrive\Documents\ASP.NETCORE DOCS\projects\BadmintonBlogs\BadmintonBlogs\obj\Debug\net10.0\compressed\h35fjumahy-{0}-46ein0sx1k-46ein0sx1k.gz
+C:\Users\ravar\OneDrive\Documents\ASP.NETCORE DOCS\projects\BadmintonBlogs\BadmintonBlogs\obj\Debug\net10.0\compressed\y38oyugh7z-{0}-v0zj4ognzu-v0zj4ognzu.gz
+C:\Users\ravar\OneDrive\Documents\ASP.NETCORE DOCS\projects\BadmintonBlogs\BadmintonBlogs\obj\Debug\net10.0\compressed\t5plf3zjzx-{0}-37tfw0ft22-37tfw0ft22.gz
+C:\Users\ravar\OneDrive\Documents\ASP.NETCORE DOCS\projects\BadmintonBlogs\BadmintonBlogs\obj\Debug\net10.0\compressed\40fbzjgcxa-{0}-hrwsygsryq-hrwsygsryq.gz
+C:\Users\ravar\OneDrive\Documents\ASP.NETCORE DOCS\projects\BadmintonBlogs\BadmintonBlogs\obj\Debug\net10.0\compressed\3pne5bpx18-{0}-pk9g2wxc8p-pk9g2wxc8p.gz
+C:\Users\ravar\OneDrive\Documents\ASP.NETCORE DOCS\projects\BadmintonBlogs\BadmintonBlogs\obj\Debug\net10.0\compressed\nqwgnhrf5c-{0}-ft3s53vfgj-ft3s53vfgj.gz
+C:\Users\ravar\OneDrive\Documents\ASP.NETCORE DOCS\projects\BadmintonBlogs\BadmintonBlogs\obj\Debug\net10.0\compressed\08tbrw9l60-{0}-6cfz1n2cew-6cfz1n2cew.gz
+C:\Users\ravar\OneDrive\Documents\ASP.NETCORE DOCS\projects\BadmintonBlogs\BadmintonBlogs\obj\Debug\net10.0\compressed\xa6zpjgk2n-{0}-6pdc2jztkx-6pdc2jztkx.gz
+C:\Users\ravar\OneDrive\Documents\ASP.NETCORE DOCS\projects\BadmintonBlogs\BadmintonBlogs\obj\Debug\net10.0\compressed\zgpa48ds0k-{0}-493y06b0oq-493y06b0oq.gz
+C:\Users\ravar\OneDrive\Documents\ASP.NETCORE DOCS\projects\BadmintonBlogs\BadmintonBlogs\obj\Debug\net10.0\compressed\8bw2zzpzuv-{0}-iovd86k7lj-iovd86k7lj.gz
+C:\Users\ravar\OneDrive\Documents\ASP.NETCORE DOCS\projects\BadmintonBlogs\BadmintonBlogs\obj\Debug\net10.0\compressed\cnpjhx8h2i-{0}-vr1egmr9el-vr1egmr9el.gz
+C:\Users\ravar\OneDrive\Documents\ASP.NETCORE DOCS\projects\BadmintonBlogs\BadmintonBlogs\obj\Debug\net10.0\compressed\8o6iu5f9z2-{0}-kbrnm935zg-kbrnm935zg.gz
+C:\Users\ravar\OneDrive\Documents\ASP.NETCORE DOCS\projects\BadmintonBlogs\BadmintonBlogs\obj\Debug\net10.0\compressed\7j2dthg5dg-{0}-jj8uyg4cgr-jj8uyg4cgr.gz
+C:\Users\ravar\OneDrive\Documents\ASP.NETCORE DOCS\projects\BadmintonBlogs\BadmintonBlogs\obj\Debug\net10.0\compressed\huyzs58o04-{0}-y7v9cxd14o-y7v9cxd14o.gz
+C:\Users\ravar\OneDrive\Documents\ASP.NETCORE DOCS\projects\BadmintonBlogs\BadmintonBlogs\obj\Debug\net10.0\compressed\zackh90222-{0}-notf2xhcfb-notf2xhcfb.gz
+C:\Users\ravar\OneDrive\Documents\ASP.NETCORE DOCS\projects\BadmintonBlogs\BadmintonBlogs\obj\Debug\net10.0\compressed\v9tlqpwp4b-{0}-h1s4sie4z3-h1s4sie4z3.gz
+C:\Users\ravar\OneDrive\Documents\ASP.NETCORE DOCS\projects\BadmintonBlogs\BadmintonBlogs\obj\Debug\net10.0\compressed\3h39ywgyh8-{0}-63fj8s7r0e-63fj8s7r0e.gz
+C:\Users\ravar\OneDrive\Documents\ASP.NETCORE DOCS\projects\BadmintonBlogs\BadmintonBlogs\obj\Debug\net10.0\compressed\oqpb4ltjq6-{0}-0j3bgjxly4-0j3bgjxly4.gz
+C:\Users\ravar\OneDrive\Documents\ASP.NETCORE DOCS\projects\BadmintonBlogs\BadmintonBlogs\obj\Debug\net10.0\compressed\9z0syiv6kv-{0}-47otxtyo56-47otxtyo56.gz
+C:\Users\ravar\OneDrive\Documents\ASP.NETCORE DOCS\projects\BadmintonBlogs\BadmintonBlogs\obj\Debug\net10.0\compressed\vc6h1zlk4s-{0}-4v8eqarkd7-4v8eqarkd7.gz
+C:\Users\ravar\OneDrive\Documents\ASP.NETCORE DOCS\projects\BadmintonBlogs\BadmintonBlogs\obj\Debug\net10.0\compressed\fxw6tx13ej-{0}-356vix0kms-356vix0kms.gz
+C:\Users\ravar\OneDrive\Documents\ASP.NETCORE DOCS\projects\BadmintonBlogs\BadmintonBlogs\obj\Debug\net10.0\compressed\ay8dmis6f0-{0}-83jwlth58m-83jwlth58m.gz
+C:\Users\ravar\OneDrive\Documents\ASP.NETCORE DOCS\projects\BadmintonBlogs\BadmintonBlogs\obj\Debug\net10.0\compressed\uewfdq5s0o-{0}-mrlpezrjn3-mrlpezrjn3.gz
+C:\Users\ravar\OneDrive\Documents\ASP.NETCORE DOCS\projects\BadmintonBlogs\BadmintonBlogs\obj\Debug\net10.0\compressed\le8dpnlydl-{0}-lzl9nlhx6b-lzl9nlhx6b.gz
+C:\Users\ravar\OneDrive\Documents\ASP.NETCORE DOCS\projects\BadmintonBlogs\BadmintonBlogs\obj\Debug\net10.0\compressed\tlod77wy77-{0}-ag7o75518u-ag7o75518u.gz
+C:\Users\ravar\OneDrive\Documents\ASP.NETCORE DOCS\projects\BadmintonBlogs\BadmintonBlogs\obj\Debug\net10.0\compressed\zejgatcj8d-{0}-x0q3zqp4vz-x0q3zqp4vz.gz
+C:\Users\ravar\OneDrive\Documents\ASP.NETCORE DOCS\projects\BadmintonBlogs\BadmintonBlogs\obj\Debug\net10.0\compressed\sa0o380y4x-{0}-0i3buxo5is-0i3buxo5is.gz
+C:\Users\ravar\OneDrive\Documents\ASP.NETCORE DOCS\projects\BadmintonBlogs\BadmintonBlogs\obj\Debug\net10.0\compressed\m7cqfzlfre-{0}-o1o13a6vjx-o1o13a6vjx.gz
+C:\Users\ravar\OneDrive\Documents\ASP.NETCORE DOCS\projects\BadmintonBlogs\BadmintonBlogs\obj\Debug\net10.0\compressed\vsvostt58p-{0}-ttgo8qnofa-ttgo8qnofa.gz
+C:\Users\ravar\OneDrive\Documents\ASP.NETCORE DOCS\projects\BadmintonBlogs\BadmintonBlogs\obj\Debug\net10.0\compressed\hbzk1ytxht-{0}-2z0ns9nrw6-2z0ns9nrw6.gz
+C:\Users\ravar\OneDrive\Documents\ASP.NETCORE DOCS\projects\BadmintonBlogs\BadmintonBlogs\obj\Debug\net10.0\compressed\jeeief15jc-{0}-muycvpuwrr-muycvpuwrr.gz
+C:\Users\ravar\OneDrive\Documents\ASP.NETCORE DOCS\projects\BadmintonBlogs\BadmintonBlogs\obj\Debug\net10.0\compressed\p3ytdkyw6f-{0}-87fc7y1x7t-87fc7y1x7t.gz
+C:\Users\ravar\OneDrive\Documents\ASP.NETCORE DOCS\projects\BadmintonBlogs\BadmintonBlogs\obj\Debug\net10.0\compressed\5hoh1t9suw-{0}-mlv21k5csn-mlv21k5csn.gz
+C:\Users\ravar\OneDrive\Documents\ASP.NETCORE DOCS\projects\BadmintonBlogs\BadmintonBlogs\obj\Debug\net10.0\compressed\u8ho9y078a-{0}-g4yh24nygm-g4yh24nygm.gz
+C:\Users\ravar\OneDrive\Documents\ASP.NETCORE DOCS\projects\BadmintonBlogs\BadmintonBlogs\obj\Debug\net10.0\compressed\4l4oi242mq-{0}-g4yh24nygm-g4yh24nygm.gz
+C:\Users\ravar\OneDrive\Documents\ASP.NETCORE DOCS\projects\BadmintonBlogs\BadmintonBlogs\obj\Debug\net10.0\staticwebassets.build.json
+C:\Users\ravar\OneDrive\Documents\ASP.NETCORE DOCS\projects\BadmintonBlogs\BadmintonBlogs\obj\Debug\net10.0\staticwebassets.build.json.cache
+C:\Users\ravar\OneDrive\Documents\ASP.NETCORE DOCS\projects\BadmintonBlogs\BadmintonBlogs\obj\Debug\net10.0\staticwebassets.development.json
+C:\Users\ravar\OneDrive\Documents\ASP.NETCORE DOCS\projects\BadmintonBlogs\BadmintonBlogs\obj\Debug\net10.0\staticwebassets.build.endpoints.json
+C:\Users\ravar\OneDrive\Documents\ASP.NETCORE DOCS\projects\BadmintonBlogs\BadmintonBlogs\obj\Debug\net10.0\swae.build.ex.cache
+C:\Users\ravar\OneDrive\Documents\ASP.NETCORE DOCS\projects\BadmintonBlogs\BadmintonBlogs\obj\Debug\net10.0\staticwebassets.upToDateCheck.txt
+C:\Users\ravar\OneDrive\Documents\ASP.NETCORE DOCS\projects\BadmintonBlogs\BadmintonBlogs\obj\Debug\net10.0\BadmintonBlogs.dll
+C:\Users\ravar\OneDrive\Documents\ASP.NETCORE DOCS\projects\BadmintonBlogs\BadmintonBlogs\obj\Debug\net10.0\refint\BadmintonBlogs.dll
+C:\Users\ravar\OneDrive\Documents\ASP.NETCORE DOCS\projects\BadmintonBlogs\BadmintonBlogs\obj\Debug\net10.0\BadmintonBlogs.pdb
+C:\Users\ravar\OneDrive\Documents\ASP.NETCORE DOCS\projects\BadmintonBlogs\BadmintonBlogs\obj\Debug\net10.0\BadmintonBlogs.genruntimeconfig.cache
+C:\Users\ravar\OneDrive\Documents\ASP.NETCORE DOCS\projects\BadmintonBlogs\BadmintonBlogs\obj\Debug\net10.0\ref\BadmintonBlogs.dll
+C:\Users\ravar\OneDrive\Documents\ASP.NETCORE DOCS\projects\BadmintonBlogs\BadmintonBlogs\obj\Debug\net10.0\compressed\z1yyz3r5tp-{0}-vn60p1ceq8-vn60p1ceq8.gz
+C:\Users\user\Downloads\BadmintonBlogs\BadmintonBlogs\BadmintonBlogs\bin\Debug\net10.0\appsettings.Development.json
+C:\Users\user\Downloads\BadmintonBlogs\BadmintonBlogs\BadmintonBlogs\bin\Debug\net10.0\appsettings.json
+C:\Users\user\Downloads\BadmintonBlogs\BadmintonBlogs\BadmintonBlogs\bin\Debug\net10.0\BadmintonBlogs.staticwebassets.runtime.json
+C:\Users\user\Downloads\BadmintonBlogs\BadmintonBlogs\BadmintonBlogs\bin\Debug\net10.0\BadmintonBlogs.staticwebassets.endpoints.json
+C:\Users\user\Downloads\BadmintonBlogs\BadmintonBlogs\BadmintonBlogs\bin\Debug\net10.0\BadmintonBlogs.exe
+C:\Users\user\Downloads\BadmintonBlogs\BadmintonBlogs\BadmintonBlogs\bin\Debug\net10.0\BadmintonBlogs.deps.json
+C:\Users\user\Downloads\BadmintonBlogs\BadmintonBlogs\BadmintonBlogs\bin\Debug\net10.0\BadmintonBlogs.runtimeconfig.json
+C:\Users\user\Downloads\BadmintonBlogs\BadmintonBlogs\BadmintonBlogs\bin\Debug\net10.0\BadmintonBlogs.dll
+C:\Users\user\Downloads\BadmintonBlogs\BadmintonBlogs\BadmintonBlogs\bin\Debug\net10.0\BadmintonBlogs.pdb
+C:\Users\user\Downloads\BadmintonBlogs\BadmintonBlogs\BadmintonBlogs\obj\Debug\net10.0\rpswa.dswa.cache.json
+C:\Users\user\Downloads\BadmintonBlogs\BadmintonBlogs\BadmintonBlogs\obj\Debug\net10.0\BadmintonBlogs.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\user\Downloads\BadmintonBlogs\BadmintonBlogs\BadmintonBlogs\obj\Debug\net10.0\BadmintonBlogs.AssemblyInfoInputs.cache
+C:\Users\user\Downloads\BadmintonBlogs\BadmintonBlogs\BadmintonBlogs\obj\Debug\net10.0\BadmintonBlogs.AssemblyInfo.cs
+C:\Users\user\Downloads\BadmintonBlogs\BadmintonBlogs\BadmintonBlogs\obj\Debug\net10.0\BadmintonBlogs.csproj.CoreCompileInputs.cache
+C:\Users\user\Downloads\BadmintonBlogs\BadmintonBlogs\BadmintonBlogs\obj\Debug\net10.0\BadmintonBlogs.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\user\Downloads\BadmintonBlogs\BadmintonBlogs\BadmintonBlogs\obj\Debug\net10.0\BadmintonBlogs.RazorAssemblyInfo.cache
+C:\Users\user\Downloads\BadmintonBlogs\BadmintonBlogs\BadmintonBlogs\obj\Debug\net10.0\BadmintonBlogs.RazorAssemblyInfo.cs
+C:\Users\user\Downloads\BadmintonBlogs\BadmintonBlogs\BadmintonBlogs\obj\Debug\net10.0\rjimswa.dswa.cache.json
+C:\Users\user\Downloads\BadmintonBlogs\BadmintonBlogs\BadmintonBlogs\obj\Debug\net10.0\rjsmrazor.dswa.cache.json
+C:\Users\user\Downloads\BadmintonBlogs\BadmintonBlogs\BadmintonBlogs\obj\Debug\net10.0\rjsmcshtml.dswa.cache.json
+C:\Users\user\Downloads\BadmintonBlogs\BadmintonBlogs\BadmintonBlogs\obj\Debug\net10.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
+C:\Users\user\Downloads\BadmintonBlogs\BadmintonBlogs\BadmintonBlogs\obj\Debug\net10.0\scopedcss\bundle\BadmintonBlogs.styles.css
+C:\Users\user\Downloads\BadmintonBlogs\BadmintonBlogs\BadmintonBlogs\obj\Debug\net10.0\scopedcss\projectbundle\BadmintonBlogs.bundle.scp.css
+C:\Users\user\Downloads\BadmintonBlogs\BadmintonBlogs\BadmintonBlogs\obj\Debug\net10.0\compressed\z1yyz3r5tp-{0}-vn60p1ceq8-vn60p1ceq8.gz
+C:\Users\user\Downloads\BadmintonBlogs\BadmintonBlogs\BadmintonBlogs\obj\Debug\net10.0\compressed\4t99791zdx-{0}-61n19gt1b8-61n19gt1b8.gz
+C:\Users\user\Downloads\BadmintonBlogs\BadmintonBlogs\BadmintonBlogs\obj\Debug\net10.0\compressed\0ai1tscga0-{0}-xtxxf3hu2r-xtxxf3hu2r.gz
+C:\Users\user\Downloads\BadmintonBlogs\BadmintonBlogs\BadmintonBlogs\obj\Debug\net10.0\compressed\0tm4muclka-{0}-bqjiyaj88i-bqjiyaj88i.gz
+C:\Users\user\Downloads\BadmintonBlogs\BadmintonBlogs\BadmintonBlogs\obj\Debug\net10.0\compressed\j24t4i60j6-{0}-c2jlpeoesf-c2jlpeoesf.gz
+C:\Users\user\Downloads\BadmintonBlogs\BadmintonBlogs\BadmintonBlogs\obj\Debug\net10.0\compressed\7lp13lzr5p-{0}-erw9l3u2r3-erw9l3u2r3.gz
+C:\Users\user\Downloads\BadmintonBlogs\BadmintonBlogs\BadmintonBlogs\obj\Debug\net10.0\compressed\boj22xfikd-{0}-aexeepp0ev-aexeepp0ev.gz
+C:\Users\user\Downloads\BadmintonBlogs\BadmintonBlogs\BadmintonBlogs\obj\Debug\net10.0\compressed\u8y1skzjwm-{0}-d7shbmvgxk-d7shbmvgxk.gz
+C:\Users\user\Downloads\BadmintonBlogs\BadmintonBlogs\BadmintonBlogs\obj\Debug\net10.0\compressed\qjw3rtk7ht-{0}-ausgxo2sd3-ausgxo2sd3.gz
+C:\Users\user\Downloads\BadmintonBlogs\BadmintonBlogs\BadmintonBlogs\obj\Debug\net10.0\compressed\9z3a563gru-{0}-k8d9w2qqmf-k8d9w2qqmf.gz
+C:\Users\user\Downloads\BadmintonBlogs\BadmintonBlogs\BadmintonBlogs\obj\Debug\net10.0\compressed\1am1bqd59b-{0}-cosvhxvwiu-cosvhxvwiu.gz
+C:\Users\user\Downloads\BadmintonBlogs\BadmintonBlogs\BadmintonBlogs\obj\Debug\net10.0\compressed\ooqjc31i2z-{0}-ub07r2b239-ub07r2b239.gz
+C:\Users\user\Downloads\BadmintonBlogs\BadmintonBlogs\BadmintonBlogs\obj\Debug\net10.0\compressed\3q2rzuftfk-{0}-fvhpjtyr6v-fvhpjtyr6v.gz
+C:\Users\user\Downloads\BadmintonBlogs\BadmintonBlogs\BadmintonBlogs\obj\Debug\net10.0\compressed\l8l4szqc2e-{0}-b7pk76d08c-b7pk76d08c.gz
+C:\Users\user\Downloads\BadmintonBlogs\BadmintonBlogs\BadmintonBlogs\obj\Debug\net10.0\compressed\5nlpa7h4hn-{0}-fsbi9cje9m-fsbi9cje9m.gz
+C:\Users\user\Downloads\BadmintonBlogs\BadmintonBlogs\BadmintonBlogs\obj\Debug\net10.0\compressed\zeetcb4zgw-{0}-rzd6atqjts-rzd6atqjts.gz
+C:\Users\user\Downloads\BadmintonBlogs\BadmintonBlogs\BadmintonBlogs\obj\Debug\net10.0\compressed\xd6mkj6i3r-{0}-ee0r1s7dh0-ee0r1s7dh0.gz
+C:\Users\user\Downloads\BadmintonBlogs\BadmintonBlogs\BadmintonBlogs\obj\Debug\net10.0\compressed\gosqhondv9-{0}-dxx9fxp4il-dxx9fxp4il.gz
+C:\Users\user\Downloads\BadmintonBlogs\BadmintonBlogs\BadmintonBlogs\obj\Debug\net10.0\compressed\hdz7fza76u-{0}-jd9uben2k1-jd9uben2k1.gz
+C:\Users\user\Downloads\BadmintonBlogs\BadmintonBlogs\BadmintonBlogs\obj\Debug\net10.0\compressed\loxwz8b4wv-{0}-khv3u5hwcm-khv3u5hwcm.gz
+C:\Users\user\Downloads\BadmintonBlogs\BadmintonBlogs\BadmintonBlogs\obj\Debug\net10.0\compressed\wn4gbw2mw0-{0}-r4e9w2rdcm-r4e9w2rdcm.gz
+C:\Users\user\Downloads\BadmintonBlogs\BadmintonBlogs\BadmintonBlogs\obj\Debug\net10.0\compressed\n4awgsi9c0-{0}-lcd1t2u6c8-lcd1t2u6c8.gz
+C:\Users\user\Downloads\BadmintonBlogs\BadmintonBlogs\BadmintonBlogs\obj\Debug\net10.0\compressed\n8xq8tyj1w-{0}-c2oey78nd0-c2oey78nd0.gz
+C:\Users\user\Downloads\BadmintonBlogs\BadmintonBlogs\BadmintonBlogs\obj\Debug\net10.0\compressed\ow3063e30i-{0}-tdbxkamptv-tdbxkamptv.gz
+C:\Users\user\Downloads\BadmintonBlogs\BadmintonBlogs\BadmintonBlogs\obj\Debug\net10.0\compressed\m01egtrcd1-{0}-j5mq2jizvt-j5mq2jizvt.gz
+C:\Users\user\Downloads\BadmintonBlogs\BadmintonBlogs\BadmintonBlogs\obj\Debug\net10.0\compressed\n842nxlsxm-{0}-06098lyss8-06098lyss8.gz
+C:\Users\user\Downloads\BadmintonBlogs\BadmintonBlogs\BadmintonBlogs\obj\Debug\net10.0\compressed\q23qm17eny-{0}-nvvlpmu67g-nvvlpmu67g.gz
+C:\Users\user\Downloads\BadmintonBlogs\BadmintonBlogs\BadmintonBlogs\obj\Debug\net10.0\compressed\ug7szh9a08-{0}-s35ty4nyc5-s35ty4nyc5.gz
+C:\Users\user\Downloads\BadmintonBlogs\BadmintonBlogs\BadmintonBlogs\obj\Debug\net10.0\compressed\a2a7fndham-{0}-pj5nd1wqec-pj5nd1wqec.gz
+C:\Users\user\Downloads\BadmintonBlogs\BadmintonBlogs\BadmintonBlogs\obj\Debug\net10.0\compressed\h35fjumahy-{0}-46ein0sx1k-46ein0sx1k.gz
+C:\Users\user\Downloads\BadmintonBlogs\BadmintonBlogs\BadmintonBlogs\obj\Debug\net10.0\compressed\y38oyugh7z-{0}-v0zj4ognzu-v0zj4ognzu.gz
+C:\Users\user\Downloads\BadmintonBlogs\BadmintonBlogs\BadmintonBlogs\obj\Debug\net10.0\compressed\t5plf3zjzx-{0}-37tfw0ft22-37tfw0ft22.gz
+C:\Users\user\Downloads\BadmintonBlogs\BadmintonBlogs\BadmintonBlogs\obj\Debug\net10.0\compressed\40fbzjgcxa-{0}-hrwsygsryq-hrwsygsryq.gz
+C:\Users\user\Downloads\BadmintonBlogs\BadmintonBlogs\BadmintonBlogs\obj\Debug\net10.0\compressed\3pne5bpx18-{0}-pk9g2wxc8p-pk9g2wxc8p.gz
+C:\Users\user\Downloads\BadmintonBlogs\BadmintonBlogs\BadmintonBlogs\obj\Debug\net10.0\compressed\nqwgnhrf5c-{0}-ft3s53vfgj-ft3s53vfgj.gz
+C:\Users\user\Downloads\BadmintonBlogs\BadmintonBlogs\BadmintonBlogs\obj\Debug\net10.0\compressed\08tbrw9l60-{0}-6cfz1n2cew-6cfz1n2cew.gz
+C:\Users\user\Downloads\BadmintonBlogs\BadmintonBlogs\BadmintonBlogs\obj\Debug\net10.0\compressed\xa6zpjgk2n-{0}-6pdc2jztkx-6pdc2jztkx.gz
+C:\Users\user\Downloads\BadmintonBlogs\BadmintonBlogs\BadmintonBlogs\obj\Debug\net10.0\compressed\zgpa48ds0k-{0}-493y06b0oq-493y06b0oq.gz
+C:\Users\user\Downloads\BadmintonBlogs\BadmintonBlogs\BadmintonBlogs\obj\Debug\net10.0\compressed\8bw2zzpzuv-{0}-iovd86k7lj-iovd86k7lj.gz
+C:\Users\user\Downloads\BadmintonBlogs\BadmintonBlogs\BadmintonBlogs\obj\Debug\net10.0\compressed\cnpjhx8h2i-{0}-vr1egmr9el-vr1egmr9el.gz
+C:\Users\user\Downloads\BadmintonBlogs\BadmintonBlogs\BadmintonBlogs\obj\Debug\net10.0\compressed\8o6iu5f9z2-{0}-kbrnm935zg-kbrnm935zg.gz
+C:\Users\user\Downloads\BadmintonBlogs\BadmintonBlogs\BadmintonBlogs\obj\Debug\net10.0\compressed\7j2dthg5dg-{0}-jj8uyg4cgr-jj8uyg4cgr.gz
+C:\Users\user\Downloads\BadmintonBlogs\BadmintonBlogs\BadmintonBlogs\obj\Debug\net10.0\compressed\huyzs58o04-{0}-y7v9cxd14o-y7v9cxd14o.gz
+C:\Users\user\Downloads\BadmintonBlogs\BadmintonBlogs\BadmintonBlogs\obj\Debug\net10.0\compressed\zackh90222-{0}-notf2xhcfb-notf2xhcfb.gz
+C:\Users\user\Downloads\BadmintonBlogs\BadmintonBlogs\BadmintonBlogs\obj\Debug\net10.0\compressed\v9tlqpwp4b-{0}-h1s4sie4z3-h1s4sie4z3.gz
+C:\Users\user\Downloads\BadmintonBlogs\BadmintonBlogs\BadmintonBlogs\obj\Debug\net10.0\compressed\3h39ywgyh8-{0}-63fj8s7r0e-63fj8s7r0e.gz
+C:\Users\user\Downloads\BadmintonBlogs\BadmintonBlogs\BadmintonBlogs\obj\Debug\net10.0\compressed\oqpb4ltjq6-{0}-0j3bgjxly4-0j3bgjxly4.gz
+C:\Users\user\Downloads\BadmintonBlogs\BadmintonBlogs\BadmintonBlogs\obj\Debug\net10.0\compressed\9z0syiv6kv-{0}-47otxtyo56-47otxtyo56.gz
+C:\Users\user\Downloads\BadmintonBlogs\BadmintonBlogs\BadmintonBlogs\obj\Debug\net10.0\compressed\vc6h1zlk4s-{0}-4v8eqarkd7-4v8eqarkd7.gz
+C:\Users\user\Downloads\BadmintonBlogs\BadmintonBlogs\BadmintonBlogs\obj\Debug\net10.0\compressed\fxw6tx13ej-{0}-356vix0kms-356vix0kms.gz
+C:\Users\user\Downloads\BadmintonBlogs\BadmintonBlogs\BadmintonBlogs\obj\Debug\net10.0\compressed\ay8dmis6f0-{0}-83jwlth58m-83jwlth58m.gz
+C:\Users\user\Downloads\BadmintonBlogs\BadmintonBlogs\BadmintonBlogs\obj\Debug\net10.0\compressed\uewfdq5s0o-{0}-mrlpezrjn3-mrlpezrjn3.gz
+C:\Users\user\Downloads\BadmintonBlogs\BadmintonBlogs\BadmintonBlogs\obj\Debug\net10.0\compressed\le8dpnlydl-{0}-lzl9nlhx6b-lzl9nlhx6b.gz
+C:\Users\user\Downloads\BadmintonBlogs\BadmintonBlogs\BadmintonBlogs\obj\Debug\net10.0\compressed\tlod77wy77-{0}-ag7o75518u-ag7o75518u.gz
+C:\Users\user\Downloads\BadmintonBlogs\BadmintonBlogs\BadmintonBlogs\obj\Debug\net10.0\compressed\zejgatcj8d-{0}-x0q3zqp4vz-x0q3zqp4vz.gz
+C:\Users\user\Downloads\BadmintonBlogs\BadmintonBlogs\BadmintonBlogs\obj\Debug\net10.0\compressed\sa0o380y4x-{0}-0i3buxo5is-0i3buxo5is.gz
+C:\Users\user\Downloads\BadmintonBlogs\BadmintonBlogs\BadmintonBlogs\obj\Debug\net10.0\compressed\m7cqfzlfre-{0}-o1o13a6vjx-o1o13a6vjx.gz
+C:\Users\user\Downloads\BadmintonBlogs\BadmintonBlogs\BadmintonBlogs\obj\Debug\net10.0\compressed\vsvostt58p-{0}-ttgo8qnofa-ttgo8qnofa.gz
+C:\Users\user\Downloads\BadmintonBlogs\BadmintonBlogs\BadmintonBlogs\obj\Debug\net10.0\compressed\hbzk1ytxht-{0}-2z0ns9nrw6-2z0ns9nrw6.gz
+C:\Users\user\Downloads\BadmintonBlogs\BadmintonBlogs\BadmintonBlogs\obj\Debug\net10.0\compressed\jeeief15jc-{0}-muycvpuwrr-muycvpuwrr.gz
+C:\Users\user\Downloads\BadmintonBlogs\BadmintonBlogs\BadmintonBlogs\obj\Debug\net10.0\compressed\p3ytdkyw6f-{0}-87fc7y1x7t-87fc7y1x7t.gz
+C:\Users\user\Downloads\BadmintonBlogs\BadmintonBlogs\BadmintonBlogs\obj\Debug\net10.0\compressed\5hoh1t9suw-{0}-mlv21k5csn-mlv21k5csn.gz
+C:\Users\user\Downloads\BadmintonBlogs\BadmintonBlogs\BadmintonBlogs\obj\Debug\net10.0\compressed\u8ho9y078a-{0}-g4yh24nygm-g4yh24nygm.gz
+C:\Users\user\Downloads\BadmintonBlogs\BadmintonBlogs\BadmintonBlogs\obj\Debug\net10.0\compressed\4l4oi242mq-{0}-g4yh24nygm-g4yh24nygm.gz
+C:\Users\user\Downloads\BadmintonBlogs\BadmintonBlogs\BadmintonBlogs\obj\Debug\net10.0\staticwebassets.build.json
+C:\Users\user\Downloads\BadmintonBlogs\BadmintonBlogs\BadmintonBlogs\obj\Debug\net10.0\staticwebassets.build.json.cache
+C:\Users\user\Downloads\BadmintonBlogs\BadmintonBlogs\BadmintonBlogs\obj\Debug\net10.0\staticwebassets.development.json
+C:\Users\user\Downloads\BadmintonBlogs\BadmintonBlogs\BadmintonBlogs\obj\Debug\net10.0\staticwebassets.build.endpoints.json
+C:\Users\user\Downloads\BadmintonBlogs\BadmintonBlogs\BadmintonBlogs\obj\Debug\net10.0\swae.build.ex.cache
+C:\Users\user\Downloads\BadmintonBlogs\BadmintonBlogs\BadmintonBlogs\obj\Debug\net10.0\BadmintonBlogs.dll
+C:\Users\user\Downloads\BadmintonBlogs\BadmintonBlogs\BadmintonBlogs\obj\Debug\net10.0\refint\BadmintonBlogs.dll
+C:\Users\user\Downloads\BadmintonBlogs\BadmintonBlogs\BadmintonBlogs\obj\Debug\net10.0\BadmintonBlogs.pdb
+C:\Users\user\Downloads\BadmintonBlogs\BadmintonBlogs\BadmintonBlogs\obj\Debug\net10.0\BadmintonBlogs.genruntimeconfig.cache
+C:\Users\user\Downloads\BadmintonBlogs\BadmintonBlogs\BadmintonBlogs\obj\Debug\net10.0\ref\BadmintonBlogs.dll

@@ -1,0 +1,52 @@
+﻿@model IEnumerable<BadmintonBlogs.Models.Post>
+
+@{
+    ViewData["Title"] = "Blog Posts";
+}
+
+<div class="container mt-4">
+    <h1 class="mb-4">All About Badminton Blog Posts</h1>
+
+    @if (!Model.Any())
+    {
+        <div class="alert alert-info">No blog posts found.</div>
+    }
+    else
+    {
+        <div class="row">
+            @foreach (var post in Model)
+            {
+                <div class="col-md-4 mb-4">
+                    <div class="card h-100 shadow-sm">
+                        <div class="card-body">
+                            <h5 class="card-title">
+                                <a asp-controller="Blog"
+                                       asp-action="Details"
+                                       asp-route-id="@post.Id"
+                                       class="text-decoration-none">
+                                    @post.Title
+                                </a>
+                            </h5>
+                            <p class="card-text text-muted">
+                                <small>By @post.Author</small>
+                            </p>
+                            <p class="card-text">
+                                @(post.Content.Length > 100
+                                    ? post.Content.Substring(0, 100) + "..."
+                                    : post.Content)
+                            </p>
+                        </div>
+                        <div class="card-footer">
+                            <a asp-controller="Blog"
+                                   asp-action="Details"
+                                   asp-route-id="@post.Id"
+                                   class="btn btn-primary btn-sm">
+                                Read More
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            }
+        </div>
+    }
+</div>

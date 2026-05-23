@@ -1,0 +1,141 @@
+html {
+    font-size: 14px;
+    position: relative;
+    min-height: 100%;
+}
+
+@media (min-width: 768px) {
+    html {
+        font-size: 16px;
+    }
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    margin: 0;
+    background-color: #111113;
+    color: #D7DADC;
+}
+
+.container {
+    flex: 1;
+}
+
+.btn:focus, .btn:active:focus, .btn-link.nav-link:focus, .form-control:focus, .form-check-input:focus {
+    box-shadow: 0 0 0 0.1rem white, 0 0 0 0.25rem #258cfb;
+}
+
+.form-floating > .form-control-plaintext::placeholder, .form-floating > .form-control::placeholder {
+    color: var(--bs-secondary-color);
+    text-align: end;
+}
+
+.form-floating > .form-control-plaintext:focus::placeholder, .form-floating > .form-control:focus::placeholder {
+    text-align: start;
+}
+
+/* ─── Reddit Dark Mode ─── */
+:root {
+    --reddit-orange: #FF4500;
+    --reddit-blue: #0DD3BB;
+    --reddit-card-bg: #1A1A1B;
+    --reddit-border: #343536;
+    --reddit-text: #D7DADC;
+    --reddit-muted: #818384;
+    --reddit-header-bg: #1A1A1B;
+}
+
+/* Navbar */
+.navbar {
+    background-color: var(--reddit-header-bg) !important;
+    border-bottom: 1px solid var(--reddit-border) !important;
+}
+
+.navbar-brand, .nav-link {
+    color: var(--reddit-orange) !important;
+}
+
+/* Cards */
+.card {
+    background-color: var(--reddit-card-bg);
+    border: 1px solid var(--reddit-border);
+    color: var(--reddit-text);
+}
+
+.card-title a {
+    color: var(--reddit-blue);
+    text-decoration: none;
+}
+
+    .card-title a:hover {
+        color: var(--reddit-orange);
+        text-decoration: underline;
+    }
+
+.card-footer {
+    background-color: #272729;
+    border-top: 1px solid var(--reddit-border);
+}
+
+/* Buttons */
+.btn-primary {
+    background-color: var(--reddit-orange);
+    border-color: var(--reddit-orange);
+    color: #fff;
+}
+
+    .btn-primary:hover {
+        background-color: #e03d00;
+        border-color: #e03d00;
+    }
+
+.btn-secondary {
+    background-color: transparent;
+    border-color: var(--reddit-blue);
+    color: var(--reddit-blue);
+}
+
+    .btn-secondary:hover {
+        background-color: var(--reddit-blue);
+        color: #fff;
+    }
+
+/* Typography */
+h1 {
+    color: var(--reddit-orange);
+}
+
+.text-muted {
+    color: var(--reddit-muted) !important;
+}
+
+/* Breadcrumb */
+.breadcrumb {
+    background-color: #272729;
+    padding: 8px 12px;
+    border-radius: 4px;
+}
+
+.breadcrumb-item a {
+    color: var(--reddit-blue);
+}
+
+.breadcrumb-item.active {
+    color: var(--reddit-muted);
+}
+
+/* Divider */
+hr {
+    border-color: var(--reddit-border);
+}
+
+/* Footer — always at the bottom */
+.footer {
+    background-color: var(--reddit-header-bg);
+    border-top: 1px solid var(--reddit-border) !important;
+    color: var(--reddit-muted);
+    padding: 12px 0;
+    margin-top: auto;
+}
